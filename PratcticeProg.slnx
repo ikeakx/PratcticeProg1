@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Level2/Level2.csproj" Id="45974fc4-69aa-4b81-a754-d44471103e52" />
+  <Project Path="Level3/Level3.csproj" Id="c3e7eabc-804a-4dbd-bac6-8ca77e3927ed" />
+  <Project Path="Level4/Level4.csproj" Id="866adceb-0dbc-4164-b0b2-33c36dde8fdf" />
+  <Project Path="Level5/Level5.csproj" Id="0b4e00ea-5a45-4d29-895e-aa73b8347f2e" />
+  <Project Path="Level6/Level6.csproj" Id="9d2b6b5b-866c-40d7-90eb-f46af7424a22" />
+  <Project Path="Level7/Level7.csproj" Id="c00dbb4a-30ca-4a8d-a1b8-683bd676f31f" />
+  <Project Path="Level8/Level8.csproj" Id="3f93d96b-5aad-408b-b733-79d607417866" />
+  <Project Path="PratcticeProg/Level1.csproj" Id="e2e1654e-7171-44fc-be20-42f211de84ea" />
+</Solution>
